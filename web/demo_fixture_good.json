@@ -1,0 +1,169 @@
+{
+  "domain": "brewhouse-coffee.com",
+  "score_overall": 88,
+  "score_technical": 91,
+  "score_content": 86,
+  "scores_full": {
+    "content": 20,
+    "technical": 20,
+    "onpage": 19,
+    "schema": 9,
+    "performance": 9,
+    "ai_readiness": 7,
+    "images": 5,
+    "overall": 88
+  },
+  "business_type": "local",
+  "headline_finding": "Your site is in genuinely good shape \u2014 strong technical foundation, real content, and you already rank for your core terms. The opportunity now is to widen the net to nearby high-intent searches.",
+  "big_picture": "This is a well-built website. It's server-rendered so Google sees all your content instantly, your pages are fast, your structured data is in place, and Google Analytics is tracking properly. You're already ranking on page 1 for your brand and several non-brand terms.\nThe gap is not foundations \u2014 it's reach. A handful of nearby, high-intent searches (\"specialty coffee near me\", neighbouring areas) are within striking distance. A little focused content and a steady review habit would push you from \"doing well\" to \"dominating your area\".",
+  "whats_working": [
+    "Server-rendered pages \u2014 Google sees your full content on first load, no JavaScript delay.",
+    "Fast load times \u2014 under 1.2s, comfortably inside Google's targets.",
+    "Structured data (LocalBusiness + Menu schema) is present and valid \u2014 you're eligible for rich results.",
+    "Google Analytics 4 is correctly installed \u2014 you can measure what's working.",
+    "Strong, original content \u2014 clear descriptions of your offering, location and story.",
+    "Healthy internal linking and a clean, crawlable URL structure."
+  ],
+  "ranking_summary": "You rank #1 for your brand and already hold page-1 positions for several non-brand terms like \"specialty coffee\" and \"artisan roastery\" in your city. That's a strong base most local sites never reach.",
+  "competitor_summary": "You're keeping pace with the top local competitors on content and technical quality. The main difference is review volume and a few neighbourhood-specific pages they have and you don't \u2014 both very closeable gaps.",
+  "issues": [
+    {
+      "sev": "warning",
+      "title": "A few images could load faster",
+      "desc": "Two hero images are larger than they need to be, adding ~0.4s on mobile.",
+      "fix": "Compress and serve them in WebP \u2014 your developer can do this in minutes.",
+      "plain": "Like shrinking a photo before emailing it \u2014 same picture, loads quicker.",
+      "kpi": "Mobile load time drops below 1s in PageSpeed within a day of the change.",
+      "now": "Hero images ~480KB each"
+    },
+    {
+      "sev": "warning",
+      "title": "AI-search presence could be stronger",
+      "desc": "You appear in Google well, but aren't yet cited often by ChatGPT/Perplexity for local coffee questions.",
+      "fix": "Add a short FAQ section answering the top questions people ask about specialty coffee in your area.",
+      "plain": "Give AI tools clear, quotable answers and they'll start recommending you.",
+      "kpi": "You begin appearing in AI answers for \"best specialty coffee in [your area]\" over the next 1\u20132 months.",
+      "now": "No FAQ / Q&A content"
+    },
+    {
+      "sev": "info",
+      "title": "Room to expand into nearby areas",
+      "desc": "You rank for your immediate area but not neighbouring localities where people also search.",
+      "fix": "Create one page per nearby area you serve.",
+      "plain": "Each neighbourhood page is a new doorway for customers to find you.",
+      "kpi": "New non-brand impressions appear in Search Console for the added areas within 3\u20134 weeks.",
+      "now": "Single-location focus"
+    }
+  ],
+  "actions": [
+    {
+      "title": "Compress the hero images",
+      "desc": "Quick technical win that improves mobile speed and conversions.",
+      "impact": "Low effort \u00b7 This week"
+    },
+    {
+      "title": "Add an FAQ section for AI search",
+      "desc": "Answer the top 8 questions customers ask \u2014 unlocks AI citations and featured snippets.",
+      "impact": "Medium \u00b7 High Converting"
+    },
+    {
+      "title": "Create pages for 2\u20133 nearby areas",
+      "desc": "Widen your reach to neighbouring localities where people are already searching.",
+      "impact": "Local SEO \u00b7 Month 1"
+    },
+    {
+      "title": "Build a steady review habit",
+      "desc": "Ask every happy customer \u2014 review velocity is the top Maps ranking factor.",
+      "impact": "Ongoing \u00b7 Local SEO"
+    }
+  ],
+  "keywords_ranking": [
+    {
+      "keyword": "brewhouse coffee",
+      "position": 1,
+      "volume": 2900,
+      "clicks": 1240
+    },
+    {
+      "keyword": "specialty coffee [city]",
+      "position": 4,
+      "volume": 3600,
+      "clicks": 210
+    },
+    {
+      "keyword": "artisan roastery [city]",
+      "position": 6,
+      "volume": 1300,
+      "clicks": 70
+    },
+    {
+      "keyword": "best filter coffee [city]",
+      "position": 8,
+      "volume": 880,
+      "clicks": 34
+    }
+  ],
+  "quick_wins": [
+    {
+      "keyword": "specialty coffee near me",
+      "position": 7,
+      "volume": 5400
+    },
+    {
+      "keyword": "coffee subscription india",
+      "position": 11,
+      "volume": 2100
+    }
+  ],
+  "keywords_missing": [
+    {
+      "keyword": "specialty coffee [nearby area]",
+      "volume": 1900,
+      "comp_pos": 3,
+      "comp_domain": "rivalroasters.com",
+      "opportunity": "High"
+    },
+    {
+      "keyword": "single origin beans online",
+      "volume": 1600,
+      "comp_pos": 5,
+      "comp_domain": "rivalroasters.com",
+      "opportunity": "Medium"
+    }
+  ],
+  "competitors": [
+    {
+      "domain": "brewhouse-coffee.com",
+      "keywords": 142,
+      "traffic": 18400,
+      "is_you": true
+    },
+    {
+      "domain": "rivalroasters.com",
+      "keywords": 168,
+      "traffic": 21000,
+      "is_you": false
+    },
+    {
+      "domain": "thirdwavebeans.com",
+      "keywords": 131,
+      "traffic": 16200,
+      "is_you": false
+    }
+  ],
+  "competitors_auto": true,
+  "site_info": {
+    "title": "Brewhouse Coffee \u2014 Specialty Roastery",
+    "platform": "Server-rendered",
+    "words": 1180,
+    "has_ga": true,
+    "has_ads": false,
+    "ads_list": []
+  },
+  "pdf_summary": {
+    "dev_tasks": 4,
+    "marketer_tasks": 5,
+    "pages_crawled": 6
+  },
+  "pdf_path": null
+}

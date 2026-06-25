@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+reports/*.pdf
+data/clients/
+*.backup.css
+/tmp/
+.DS_Store
+.git/

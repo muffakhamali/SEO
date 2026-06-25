@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>StrathenX SEO Check | Find Out Why You're Not #1 on Google</title>
+<meta name="description" content="Enter your website and find out exactly why your competitors rank above you, and what to do about it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css?v=27">
+</head>
+<body>
+
+<nav>
+  <div class="brand">
+    <img src="/static/img/logo-white.png" alt="StrathenX" class="brand-logo">
+    <div class="brand-tag">SEO Check</div>
+  </div>
+  <div class="nav-right">For Business Owners</div>
+</nav>
+
+<section class="hero-split" id="hero-split">
+<div class="hero-copy">
+  <div class="eyebrow">SEO Report for Business Owners</div>
+  <h1>Find Out Why You're Not<br><span>#1 on Google</span></h1>
+  <p class="hero-sub">Enter your website and in about 90 seconds we'll show you exactly what your competitors are doing that you're not, and give you a step-by-step plan to outrank them.</p>
+  <div class="hero-pills">
+    <div class="pill">✅ Built for business owners</div>
+    <div class="pill">🔍 Real competitor data</div>
+    <div class="pill">🔑 Keyword opportunities</div>
+    <div class="pill">🎯 Specific action plan</div>
+  </div>
+</div>
+
+<div class="hero-panel">
+<div class="steps-bar">
+  <div class="steps">
+    <div class="step active"><div class="step-num">1</div><div class="step-label">Website</div></div>
+    <div class="step"><div class="step-num">2</div><div class="step-label">Business</div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-label">Competitors</div></div>
+    <div class="step"><div class="step-num">4</div><div class="step-label">Payment</div></div>
+  </div>
+</div>
+
+<!-- FORM -->
+<div id="form-wrapper">
+  <div class="form-wrap">
+
+    <!-- STEP 1 -->
+    <div class="step-pane" id="step-1">
+      <div class="card">
+        <h2>What's your website?</h2>
+        <p class="card-sub">We'll scan your site and see exactly how Google sees it right now.</p>
+        <div class="field">
+          <label>Your website URL</label>
+          <div class="url-wrap">
+            <span class="url-icon">🌐</span>
+            <input type="text" id="website-url" placeholder="yourwebsite.com" autocomplete="off" autocapitalize="none" spellcheck="false">
+          </div>
+          <div class="field-hint">Just your domain. No need to add https://</div>
+          <div class="field-error" id="website-url-error"></div>
+        </div>
+        <button class="btn btn-primary" onclick="submitStep1()">Analyse My Website →</button>
+      </div>
+      <div style="text-align:center;font-size:13px;color:var(--grey);padding:8px">🔒 Read-only. We never modify your site.</div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step-pane" id="step-2" style="display:none">
+      <div class="card">
+        <h2>Tell us about your business</h2>
+        <p class="card-sub">This helps us find the right keywords and competitors for <strong id="domain-display"></strong></p>
+        <div class="field">
+          <label>What does your business do?</label>
+          <textarea id="business-desc" rows="3" placeholder=""></textarea>
+          <div class="field-hint">Be specific. The more detail, the better your results.</div>
+          <div class="field-error" id="business-desc-error"></div>
+        </div>
+        <div class="field">
+          <label>What do you want customers to do?</label>
+          <div class="pill-group">
+            <div class="pill-opt"><input type="radio" name="goal" id="g1" value="get calls" checked><label for="g1">📞 Call me</label></div>
+            <div class="pill-opt"><input type="radio" name="goal" id="g2" value="send enquiry"><label for="g2">💬 Enquire</label></div>
+            <div class="pill-opt"><input type="radio" name="goal" id="g3" value="buy online"><label for="g3">🛒 Buy online</label></div>
+            <div class="pill-opt"><input type="radio" name="goal" id="g4" value="visit store"><label for="g4">📍 Visit store</label></div>
+            <div class="pill-opt"><input type="radio" name="goal" id="g5" value="book appointment"><label for="g5">📅 Book</label></div>
+          </div>
+        </div>
+        <div class="field">
+          <label>Target city or country</label>
+          <input type="text" id="location" list="location-list" placeholder="Type or select…" autocomplete="off">
+          <datalist id="location-list">
+            <option value="Bangalore, India"></option>
+            <option value="Mumbai, India"></option>
+            <option value="Delhi, India"></option>
+            <option value="Hyderabad, India"></option>
+            <option value="Chennai, India"></option>
+            <option value="Pune, India"></option>
+            <option value="Kolkata, India"></option>
+            <option value="Ahmedabad, India"></option>
+            <option value="Jaipur, India"></option>
+            <option value="Dubai, United Arab Emirates"></option>
+            <option value="Abu Dhabi, United Arab Emirates"></option>
+            <option value="London, United Kingdom"></option>
+            <option value="New York, United States"></option>
+            <option value="Singapore"></option>
+            <option value="Afghanistan"></option>
+            <option value="Albania"></option>
+            <option value="Algeria"></option>
+            <option value="Argentina"></option>
+            <option value="Australia"></option>
+            <option value="Austria"></option>
+            <option value="Bahrain"></option>
+            <option value="Bangladesh"></option>
+            <option value="Belgium"></option>
+            <option value="Brazil"></option>
+            <option value="Bulgaria"></option>
+            <option value="Canada"></option>
+            <option value="Chile"></option>
+            <option value="China"></option>
+            <option value="Colombia"></option>
+            <option value="Croatia"></option>
+            <option value="Czechia"></option>
+            <option value="Denmark"></option>
+            <option value="Egypt"></option>
+            <option value="Estonia"></option>
+            <option value="Finland"></option>
+            <option value="France"></option>
+            <option value="Germany"></option>
+            <option value="Ghana"></option>
+            <option value="Greece"></option>
+            <option value="Hong Kong"></option>
+            <option value="Hungary"></option>
+            <option value="Iceland"></option>
+            <option value="India"></option>
+            <option value="Indonesia"></option>
+            <option value="Iran"></option>
+            <option value="Iraq"></option>
+            <option value="Ireland"></option>
+            <option value="Israel"></option>
+            <option value="Italy"></option>
+            <option value="Japan"></option>
+            <option value="Jordan"></option>
+            <option value="Kazakhstan"></option>
+            <option value="Kenya"></option>
+            <option value="Kuwait"></option>
+            <option value="Latvia"></option>
+            <option value="Lebanon"></option>
+            <option value="Lithuania"></option>
+            <option value="Luxembourg"></option>
+            <option value="Malaysia"></option>
+            <option value="Maldives"></option>
+            <option value="Malta"></option>
+            <option value="Mexico"></option>
+            <option value="Morocco"></option>
+            <option value="Nepal"></option>
+            <option value="Netherlands"></option>
+            <option value="New Zealand"></option>
+            <option value="Nigeria"></option>
+            <option value="Norway"></option>
+            <option value="Oman"></option>
+            <option value="Pakistan"></option>
+            <option value="Peru"></option>
+            <option value="Philippines"></option>
+            <option value="Poland"></option>
+            <option value="Portugal"></option>
+            <option value="Qatar"></option>
+            <option value="Romania"></option>
+            <option value="Russia"></option>
+            <option value="Saudi Arabia"></option>
+            <option value="Serbia"></option>
+            <option value="Singapore"></option>
+            <option value="Slovakia"></option>
+            <option value="Slovenia"></option>
+            <option value="South Africa"></option>
+            <option value="South Korea"></option>
+            <option value="Spain"></option>
+            <option value="Sri Lanka"></option>
+            <option value="Sweden"></option>
+            <option value="Switzerland"></option>
+            <option value="Taiwan"></option>
+            <option value="Thailand"></option>
+            <option value="Turkey"></option>
+            <option value="Ukraine"></option>
+            <option value="United Arab Emirates"></option>
+            <option value="United Kingdom"></option>
+            <option value="United States"></option>
+            <option value="Vietnam"></option>
+          </datalist>
+          <div class="field-hint">Pick from the list or type your own.</div>
+          <div class="field-error" id="location-error"></div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-secondary" onclick="goToStep(1)">← Back</button>
+          <button class="btn btn-primary" onclick="submitStep2()">Continue →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step-pane" id="step-3" style="display:none">
+      <div class="card">
+        <h2>Your competitors</h2>
+        <p class="card-sub">Add competitors if you know them, otherwise leave blank and we'll find them for you.</p>
+        <div class="field">
+          <label>Competitor websites <span style="font-weight:400;text-transform:none;color:var(--muted)">(optional)</span></label>
+          <div class="comp-inputs">
+            <input type="text" class="competitor-input" placeholder="competitor1.com">
+            <input type="text" class="competitor-input" placeholder="competitor2.com">
+            <input type="text" class="competitor-input" placeholder="competitor3.com">
+          </div>
+          <div class="field-hint">Don't know them? No problem. We'll auto-detect the sites competing for your keywords.</div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-secondary" onclick="goToStep(2)">← Back</button>
+          <button class="btn btn-primary" onclick="submitStep3()">Continue to Payment →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 4 PAYMENT -->
+    <div class="step-pane" id="step-4" style="display:none">
+      <div class="card pay-card">
+        <h2>Almost there. Unlock your report</h2>
+        <p class="card-sub">Your report for <strong id="pay-domain"></strong> is ready to generate. Pay below to get it.</p>
+
+        <div class="pay-amount"><span class="pay-cur">₹</span>499 <span class="pay-once">one report</span></div>
+
+        <div class="pay-qr-wrap">
+          <img src="/static/img/upi-qr.png" alt="UPI QR to pay ₹499" class="pay-qr">
+          <div class="pay-qr-side">
+            <div class="pay-scan">Scan to pay with any UPI app</div>
+            <div class="pay-amt-note">Amount auto-fills to ₹499 when you scan.</div>
+          </div>
+        </div>
+
+        <div class="field" style="margin-top:6px">
+          <label>Where should we send your report?</label>
+          <input type="email" id="pay-email" placeholder="you@email.com" autocomplete="email">
+          <div class="field-error" id="pay-email-error"></div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-secondary" onclick="goToStep(3)">← Back</button>
+          <button class="btn btn-primary" onclick="confirmPayment()">✓ I've Paid, Send My Report</button>
+        </div>
+        <div class="pay-trust">🔒 Your report generates in ~90 seconds after you continue.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div><!-- /hero-panel -->
+</section><!-- /hero-split -->
+
+<!-- WHAT YOU GET (landing only) -->
+<section class="landing-info" id="landing-info">
+  <div class="why-ai">
+    <div class="why-ai-eyebrow">Why not just ask AI?</div>
+    <h2 class="why-ai-h">Ask any AI for your SEO data and it will confidently make it up.</h2>
+    <p class="why-ai-p">Type "what keywords do I rank for?" into any AI tool and it invents the search volumes, the rankings, and the competitors. It sounds right. And it's wrong. <strong>StrathenX feeds AI real Google data</strong>, so every number in your report is true, not a guess.</p>
+    <div class="why-ai-cmp">
+      <div class="why-ai-col bad"><span class="why-tag">❌ AI on its own</span><p>Confident guesses. Made-up numbers. Competitors it's simply heard of.</p></div>
+      <div class="why-ai-col good"><span class="why-tag">✅ StrathenX</span><p>Real rankings, real competitor data, real search volumes, explained so you, the owner, actually get it.</p></div>
+    </div>
+  </div>
+
+  <div class="info-head">
+    <div class="info-eyebrow">What's inside your report</div>
+    <h2>Everything a business owner should know about their site</h2>
+    <p>Not a vague score. A complete breakdown of why you're not ranking, and the exact steps to fix it. Six things, every time.</p>
+  </div>
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="info-ic">🔍</div>
+      <div class="info-txt"><h3>Full Website Scan</h3><p>We read your site the way Google does: technical health, content, speed, and whatever is quietly blocking you from ranking.</p></div>
+    </div>
+    <div class="info-card">
+      <div class="info-ic">🏆</div>
+      <div class="info-txt"><h3>Competitor Gap Analysis</h3><p>The exact keywords your competitors rank for that you don't. Every missed customer, quantified by monthly searches.</p></div>
+    </div>
+    <div class="info-card">
+      <div class="info-ic">🔑</div>
+      <div class="info-txt"><h3>Keyword Opportunities</h3><p>The searches your customers actually type, including the "quick wins" you're already close to ranking for.</p></div>
+    </div>
+    <div class="info-card">
+      <div class="info-ic">📊</div>
+      <div class="info-txt"><h3>Your Scorecard</h3><p>An honest 0 to 100 score across 7 areas: content, technical, on-page, schema, speed, AI search and images.</p></div>
+    </div>
+    <div class="info-card">
+      <div class="info-ic">🛠️</div>
+      <div class="info-txt"><h3>Fixes for Your Team</h3><p>A PDF with copy-paste code for your developer and ready-to-use content briefs for your marketer.</p></div>
+    </div>
+    <div class="info-card">
+      <div class="info-ic">🎯</div>
+      <div class="info-txt"><h3>Prioritised Action Plan</h3><p>A step-by-step plan in order of impact, each with a "how you'll know it worked" so you can track progress.</p></div>
+    </div>
+  </div>
+  <div class="info-how">
+    <div class="info-how-step"><span class="info-how-n">1</span><span>Enter your website &amp; a line about your business</span></div>
+    <div class="info-how-arrow">→</div>
+    <div class="info-how-step"><span class="info-how-n">2</span><span>We scan, compare competitors &amp; reason through every finding</span></div>
+    <div class="info-how-arrow">→</div>
+    <div class="info-how-step"><span class="info-how-n">3</span><span>You get a clear, owner-friendly report &amp; a team-ready PDF, in about 90 seconds</span></div>
+  </div>
+</section>
+
+<!-- LOADING -->
+<div id="loading-screen" style="display:none">
+  <div class="loading-card">
+    <div class="loading-emoji">🔍</div>
+    <div class="loading-title">Analysing your website...</div>
+    <div class="loading-sub">This takes about 90 seconds. We're reading your site the way Google does and reasoning through every finding.</div>
+    <ul class="ls-list">
+      <li class="ls-item active" id="ls-1"><span class="ls-icon">🔍</span>Scanning your website</li>
+      <li class="ls-item" id="ls-2"><span class="ls-icon">📊</span>Checking your Google rankings</li>
+      <li class="ls-item" id="ls-3"><span class="ls-icon">🕵️</span>Finding your competitors</li>
+      <li class="ls-item" id="ls-4"><span class="ls-icon">🔑</span>Finding missing keywords</li>
+      <li class="ls-item" id="ls-5"><span class="ls-icon">🎯</span>Building your action plan</li>
+    </ul>
+  </div>
+</div>
+
+<!-- RESULTS -->
+<div id="results-screen" style="display:none">
+
+  <div class="results-hero">
+    <h2>SEO Report for <span id="res-domain"></span></h2>
+    <p id="res-title" style="font-size:13px;margin-bottom:24px;opacity:0.6"></p>
+    <p>Here's exactly where you stand, what competitors are doing, and what to fix first.</p>
+    <div class="scores-row">
+      <div class="score-box"><div class="score-num" id="score-overall"></div><div class="score-lbl">Overall Score</div></div>
+      <div class="score-box"><div class="score-num" id="score-technical"></div><div class="score-lbl">Technical</div></div>
+      <div class="score-box"><div class="score-num" id="score-content"></div><div class="score-lbl">Content</div></div>
+    </div>
+  </div>
+
+  <div class="results-body">
+
+    <div class="prize-card" id="prize-card" style="display:none">
+      <div class="prize-label">💰 The opportunity</div>
+      <div class="prize-headline" id="prize-headline"></div>
+      <div class="prize-stats">
+        <div class="prize-stat"><div class="prize-num" id="prize-visitors"></div><div class="prize-lbl">potential extra visitors</div></div>
+        <div class="prize-arrow">→</div>
+        <div class="prize-stat"><div class="prize-num" id="prize-outcome"></div><div class="prize-lbl">for your business</div></div>
+      </div>
+      <div class="prize-note" id="prize-note"></div>
+    </div>
+
+    <div class="section-card" id="scorecard-card" style="display:none">
+      <div class="section-head"><span class="section-icon">📊</span><h3 class="section-title">Your Scorecard</h3><span class="badge badge-grey">7 areas</span></div>
+      <div class="section-body"><div id="scorecard-body" class="scorecard"></div></div>
+    </div>
+
+    <div class="section-card claude-card" id="claude-card">
+      <div class="section-head"><span class="section-icon">🧠</span><h3 class="section-title">The Big Picture</h3><span class="badge badge-navy">AI-Powered</span></div>
+      <div class="section-body"><div id="claude-body"></div></div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-head"><span class="section-icon">🚨</span><h3 class="section-title">What's Holding You Back</h3><span class="badge badge-red" id="issues-badge"></span></div>
+      <div class="section-body"><div id="issues-list"></div></div>
+    </div>
+
+    <div class="section-card" id="working-card" style="display:none">
+      <div class="section-head"><span class="section-icon">✅</span><h3 class="section-title">What's Already Working</h3><span class="badge badge-green">Strengths</span></div>
+      <div class="section-body"><div id="working-body"></div></div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-head"><span class="section-icon">📍</span><h3 class="section-title">Keywords You Currently Rank For</h3><span class="badge badge-green">Your Rankings</span></div>
+      <div class="section-body"><div id="keywords-body"></div></div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-head"><span class="section-icon">⚡</span><h3 class="section-title">Quick Wins: Almost on Page 1</h3><span class="badge badge-orange">Easy Gains</span></div>
+      <div class="section-body"><div id="quickwins-body"></div></div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-head"><span class="section-icon">🕵️</span><h3 class="section-title">You vs Your Competitors</h3><span class="badge badge-orange">Gap Analysis</span></div>
+      <div class="section-body"><div id="competitors-body"></div></div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-head"><span class="section-icon">🔑</span><h3 class="section-title">Keywords Your Competitors Have, You Don't</h3><span class="badge" id="missing-badge"></span></div>
+      <div class="section-body"><div id="missing-body"></div></div>
+    </div>
+
+    <div class="section-card" id="onpage-card" style="display:none">
+      <div class="section-head"><span class="section-icon">🏷️</span><h3 class="section-title">Keywords to Target &amp; Your Meta Tags</h3><span class="badge badge-navy">Copy &amp; Paste</span></div>
+      <div class="section-body"><div id="onpage-body"></div></div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-head"><span class="section-icon">🎯</span><h3 class="section-title">Your Step-by-Step Action Plan</h3><span class="badge badge-green">Do This First</span></div>
+      <div class="section-body"><div id="actions-body"></div></div>
+    </div>
+
+    <div class="download-wrap">
+      <div class="pdf-promo">
+        <div class="pdf-promo-head">📄 Your Full Report, Built for Your Whole Team</div>
+        <p class="pdf-promo-sub">What you see above is the summary. The PDF goes deep. Forward it to your developer and marketer and they'll know exactly what to do.</p>
+        <div class="pdf-promo-cols">
+          <div class="pdf-col">
+            <div class="pdf-col-title">🛠️ For your developer</div>
+            <div class="pdf-col-body" id="dev-count">Technical fixes with copy-paste code</div>
+          </div>
+          <div class="pdf-col">
+            <div class="pdf-col-title">📣 For your marketer</div>
+            <div class="pdf-col-body" id="mkt-count">Content briefs & keyword targets</div>
+          </div>
+        </div>
+        <a id="download-btn" href="#" class="btn-download">📄 Download Full PDF Report</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cta-bar">
+    <h2>Want Us to Fix This For You?</h2>
+    <p>We'll implement everything in this report: keywords, content, technical fixes, and send you a monthly progress report.</p>
+    <a href="mailto:mir.muffakhamali@gmail.com?subject=SEO help for my website" class="btn-cta">Get a Consultation →</a>
+    <p class="cta-note">No commitment. 30-minute call. We'll tell you exactly what we'd do.</p>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="/static/img/logo-white.png" alt="StrathenX" class="footer-logo-img">
+      <p>The SEO report built for business owners. What's wrong, why it matters, and exactly how to fix it. No jargon.</p>
+      <div class="footer-contact">
+        <a href="mailto:support@strathenx.com">support@strathenx.com</a>
+        <span>Hyderabad, India</span>
+        <a href="https://strathenx.com">strathenx.com</a>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <a href="mailto:support@strathenx.com?subject=SEO help for my website" class="footer-link">Get a consultation →</a>
+      <span class="footer-copy">© 2026 StrathenX · SEO Intelligence Platform</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/static/js/app.js?v=16"></script>
+</body>
+</html>

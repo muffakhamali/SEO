@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+reports/
+data/clients/
+*.pyc
+.DS_Store

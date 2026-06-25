@@ -1,0 +1,460 @@
+{
+  "business_type": "local",
+  "business_summary": "Specialty coffee roastery and caf\u00e9 in Jubilee Hills, Hyderabad, serving artisan coffee and pastries since 2023.",
+  "scores": {
+    "content": 8,
+    "technical": 12,
+    "onpage": 22,
+    "schema": 0,
+    "performance": 15,
+    "ai_readiness": 0,
+    "images": 3,
+    "overall": 14
+  },
+  "big_picture": "Grano Coffee has good branding fundamentals \u2014 a clean title tag, alt text on images, and GA4 tracking. The caf\u00e9 clearly exists and has real content (708 words, 15 images after the page loads). But there's a catastrophic technical problem: almost everything Google and AI systems see is loaded via JavaScript, meaning the initial HTML has only 8 words. Search engines crawl the bare skeleton first, then *maybe* come back to render JavaScript later. For a local caf\u00e9 competing in 'specialty coffee Hyderabad' or 'best caf\u00e9 Jubilee Hills', this is the difference between showing up and being invisible.\n\nThe site has zero keyword rankings, no schema markup for local business signals (address, hours, menu), and isn't crawlable by AI systems like ChatGPT or Perplexity that recommend coffee shops. There's no HTTPS security (the lock icon customers expect), no internal linking between pages, and no structured data telling Google Maps this is a caf\u00e9 with reviews and location.\n\nThe single biggest problem: your entire storefront is locked behind a JavaScript curtain. A customer walking by can see your caf\u00e9; Google walking by sees an empty room.",
+  "headline_finding": "Google's first crawl sees only 8 words of raw HTML before JavaScript runs \u2014 your 708 words of content, 15 images, and entire caf\u00e9 story are invisible to search engines and AI recommendation tools during initial indexing.",
+  "issues": [
+    {
+      "title": "JavaScript-Rendered Content Blocks Search Visibility",
+      "severity": "urgent",
+      "whats_now": "The raw HTML delivered to crawlers contains only 8 words. All 708 words of actual content and all 15 images load via JavaScript after the page is delivered. Google may eventually render it, but AI crawlers (ChatGPT, Perplexity, Gemini) and the initial index pass don't see it.",
+      "why_problem": "When someone searches 'specialty coffee near me' or asks ChatGPT 'best caf\u00e9 in Jubilee Hills', those systems read the initial HTML. They see 8 words and move on. You're competing against caf\u00e9s whose menus, ambiance descriptions, and roasting story are immediately visible. For a local business, being invisible to AI recommendation engines in 2025 means missing the customers who ask their phone where to get good coffee.",
+      "how_to_fix": "Implement server-side rendering (SSR) or static site generation so the initial HTML includes your full text and image tags. If using a framework like React/Vue, switch to Next.js (React) or Nuxt (Vue) with SSR enabled. Alternatively, rebuild the homepage with content in plain HTML/CSS and use JavaScript only for animations or non-essential features. The goal: when a bot requests the page, the first response includes all content.",
+      "plain_terms": "Your caf\u00e9's menu is written in invisible ink that only shows up under a UV light \u2014 but Google's wearing regular glasses on the first visit.",
+      "how_youll_know": "Non-brand impressions in Search Console climb within 3-4 weeks."
+    },
+    {
+      "title": "No HTTPS Security Certificate",
+      "severity": "urgent",
+      "whats_now": "The site loads over HTTP, not HTTPS. Browsers show 'Not Secure' in the address bar. Google has confirmed HTTPS is a ranking signal and Chrome actively warns users on HTTP sites, especially if there's any form input.",
+      "why_problem": "Customer trust: seeing 'Not Secure' before ordering coffee online or filling out a contact form makes people leave. Google slightly demotes HTTP sites in rankings. If you ever add online ordering or a newsletter signup, browsers will block it or show scary warnings. For a premium 'specialty' brand, this looks unpolished.",
+      "how_to_fix": "Install a free SSL certificate via Let's Encrypt (most hosts like LiteSpeed/cPanel offer one-click install). Once installed, redirect all HTTP traffic to HTTPS via .htaccess or server config. Typical cost: $0. Typical time: 10 minutes if your host has auto-SSL, or 30 minutes if manual.",
+      "plain_terms": "It's like having a beautifully designed caf\u00e9 but leaving the front door visibly unlocked with a sign saying 'security system off'.",
+      "how_youll_know": "Non-brand impressions in Search Console climb within 3-4 weeks."
+    },
+    {
+      "title": "Zero Schema Markup for Local Business Signals",
+      "severity": "critical",
+      "whats_now": "No LocalBusiness, Restaurant, or CafeOrCoffeeShop schema detected. Google has no structured data about your address, phone number, opening hours, price range, menu, or review ratings.",
+      "why_problem": "Schema is how you *tell* Google you're a caf\u00e9, not a blog about coffee. It powers rich results like Maps listings with hours, star ratings in search, and 'Open now' badges. Competitors with schema get the visual real estate (photos, hours, reviews) in search results; you get a plain blue link. For local businesses, schema is the difference between a Google Maps pin with details versus a dot on a map.",
+      "how_to_fix": "Add LocalBusiness and CafeOrCoffeeShop schema to your homepage. Include: name, address, phone, geo-coordinates, opening hours, priceRange ($$), servesCuisine ('Coffee', 'Pastries'), and aggregateRating if you have reviews. Use Google's Structured Data Markup Helper or a plugin if on WordPress. Validate with schema.org validator. This is copy-paste JSON-LD code in your <head>.",
+      "plain_terms": "You opened a caf\u00e9 but never put up a sign with your hours, address, or 'we serve coffee here' \u2014 so people drive past looking for clues.",
+      "how_youll_know": "Non-brand impressions in Search Console climb within 3-4 weeks."
+    },
+    {
+      "title": "No Keyword Rankings Detected",
+      "severity": "critical",
+      "whats_now": "The site has zero tracked rankings for any keywords \u2014 brand ('grano coffee'), category ('specialty coffee Hyderabad'), or local ('caf\u00e9 Jubilee Hills', 'coffee shop near me').",
+      "why_problem": "For a local caf\u00e9, organic rankings are secondary to Google Maps, but you still need to rank for brand searches and long-tail queries like 'best pour-over coffee Hyderabad' or 'artisan coffee roasters near me'. Right now, if someone Googles your name, you may not appear. The JS-rendering issue and lack of schema/content mean Google doesn't know what you do or where you are.",
+      "how_to_fix": "Fix the JS-rendering issue first (urgent). Then create location + service pages: 'Specialty Coffee in Jubilee Hills', 'About Our Roastery', 'Menu' with detailed drink descriptions. Claim and optimize your Google Business Profile (the single most important action for local). Get that verified, add photos, hours, and collect reviews. Rankings will follow once Google can read your content and knows you're a caf\u00e9.",
+      "plain_terms": "You're not on the map yet \u2014 literally or figuratively. First step is planting a flag (Google Business Profile), second is making sure the flag has your name on it (schema + readable content).",
+      "how_youll_know": "Non-brand impressions in Search Console climb within 3-4 weeks."
+    },
+    {
+      "title": "Missing AI Discoverability (llms.txt Exists But Content Isn't Crawlable)",
+      "severity": "high",
+      "whats_now": "An llms.txt file is present (good intent!), but because the site's content is JavaScript-rendered, AI crawlers hitting the raw HTML get only 8 words. LLMs can't recommend a caf\u00e9 they can't read about.",
+      "why_problem": "In 2025, many customers ask ChatGPT, Perplexity, or Google's AI Overviews 'where should I get coffee in Jubilee Hills'. If your content is unreadable, you're excluded from AI-generated recommendations. Competitors with server-rendered content and rich descriptions ('single-origin beans', 'cozy ambiance', 'pour-over bar') get mentioned; you don't.",
+      "how_to_fix": "First, fix server-side rendering so AI bots see your full content. Then enrich llms.txt with a summary: 'Grano Coffee Affairs is a specialty coffee roastery and caf\u00e9 in Jubilee Hills, Hyderabad. We roast single-origin beans locally, serve pour-over and espresso drinks, and offer fresh pastries. Known for cozy ambiance and expertly crafted lattes. Open [hours]. Located at [address].' Keep it under 200 words, factual, keyword-rich.",
+      "plain_terms": "You hung a 'recommended by AI' sign outside, but the AI can't read your menu through the tinted windows.",
+      "how_youll_know": "Non-brand impressions in Search Console climb within 3-4 weeks."
+    },
+    {
+      "title": "No Internal Linking or Site Structure",
+      "severity": "high",
+      "whats_now": "Zero internal links detected on the homepage. A one-page site with no navigation to 'Menu', 'About', 'Location', 'Roastery' or 'Contact' pages.",
+      "why_problem": "Google understands your site's importance and topical depth by crawling links. A one-page site says 'we have one thing to say'. A caf\u00e9 should have pages for the menu (rich keyword opportunity: 'cortado', 'flat white', 'single-origin Ethiopia'), the story (trust and brand searches), location/contact (local SEO), and maybe a blog ('how we roast', 'coffee brewing tips'). Internal links distribute ranking power and help customers find information.",
+      "how_to_fix": "Create at least 4 core pages: Menu (list drinks with descriptions and prices), About (your story, the roastery, why specialty coffee matters), Location/Contact (map, hours, parking, phone), and optionally a Blog or Events page. Link them from a header navigation and footer. Each page should have unique title tags and H1s with location keywords ('Our Roastery in Jubilee Hills', 'Specialty Coffee Menu \u2013 Hyderabad').",
+      "plain_terms": "Your website is a single flyer on a corkboard. Competitors have a whole brochure with pages for the menu, story, and how to visit.",
+      "how_youll_know": "Non-brand impressions in Search Console climb within 3-4 weeks."
+    },
+    {
+      "title": "Missing Canonical URL",
+      "severity": "medium",
+      "whats_now": "No canonical tag detected. This can cause Google to index both 'granocoffee.in' and 'www.granocoffee.in' (and HTTP vs HTTPS versions once SSL is added) as separate pages, splitting ranking signals.",
+      "why_problem": "If Google sees 4 versions of your homepage (http/https, www/non-www), it dilutes authority. One version might rank, the others are duplicates. For a small site this isn't catastrophic, but it's a waste of crawl budget and link equity.",
+      "how_to_fix": "Choose one preferred version (e.g., https://granocoffee.in) and add <link rel='canonical' href='https://granocoffee.in/'> to the <head> of every page. Set up 301 redirects so all other versions (www, http) redirect to the canonical version. Configure this in .htaccess or your LiteSpeed server settings.",
+      "plain_terms": "You have four identical front doors to your caf\u00e9, and Google doesn't know which one is the 'real' entrance \u2014 so it splits the credit between all four.",
+      "how_youll_know": "Non-brand impressions in Search Console climb within 3-4 weeks."
+    },
+    {
+      "title": "No H2 Structure for Content Hierarchy",
+      "severity": "medium",
+      "whats_now": "The page has one H1 ('Our Passion Is in Our Coffee') but zero H2 tags. The 708 words of content after JS-render lack clear section headings.",
+      "why_problem": "H2s help Google understand content structure and extract featured snippet answers. For a caf\u00e9, sections like 'Our Coffee', 'The Menu', 'Visit Us', 'What Makes Us Special' give Google clear signals for queries. They also improve readability for users scanning the page.",
+      "how_to_fix": "Break the homepage content into logical sections with H2 tags: 'Locally Roasted Specialty Coffee', 'Our Menu', 'Visit Our Caf\u00e9 in Jubilee Hills', 'Why Choose Grano'. Include location keywords naturally in at least one H2. Ensure these H2s are in the HTML (not generated purely by JS) once SSR is implemented.",
+      "plain_terms": "Your menu has all the dishes listed in one paragraph with no section headers for 'Drinks', 'Food', 'Specials' \u2014 customers have to hunt for what they want.",
+      "how_youll_know": "Non-brand impressions in Search Console climb within 3-4 weeks."
+    }
+  ],
+  "whats_working": [
+    "Title tag is well-optimized: 57 characters, includes brand, service ('Specialty Coffee Shop'), and location ('Hyderabad') \u2014 good for brand searches once indexing improves.",
+    "Meta description is customer-focused and includes key benefits ('Premium artisan coffee', 'locally roasted', 'specialty lattes, fresh pastries') with a call-to-action vibe.",
+    "All 15 images have alt text (0 missing) after rendering \u2014 good accessibility and image SEO foundation, though the JS-rendering issue means Google may not see them initially.",
+    "GA4 analytics installed and tracking properly \u2014 you have data on visitor behavior to inform future optimizations.",
+    "Open Graph tags present \u2014 when someone shares your site on social media (Facebook, WhatsApp), it will display a rich preview with image and description.",
+    "Viewport meta tag present \u2014 site is mobile-responsive, critical since 70%+ of 'coffee near me' searches happen on phones."
+  ],
+  "ranking_summary": "No keyword rankings detected at all \u2014 the site does not currently rank for brand terms ('grano coffee', 'grano coffee affairs hyderabad'), category terms ('specialty coffee hyderabad', 'coffee roastery jubilee hills'), or local discovery terms ('best caf\u00e9 near me', 'coffee shop jubilee hills'). This is consistent with the JavaScript-rendering and schema issues preventing proper indexing. For a local caf\u00e9, the immediate priority is Google Business Profile optimization (not detected in this audit), as Maps rankings drive 60-80% of foot traffic for hospitality businesses. Organic rankings will remain near-zero until the content is crawlable and schema is implemented.",
+  "competitor_summary": "No competitor data was provided in this audit, so direct comparison is not possible. However, directionally: established Hyderabad specialty coffee competitors like Third Wave Coffee, Blue Tokai, or local independents in Jubilee Hills/Banjara Hills likely have Google Business Profiles with 100+ reviews, schema markup, server-rendered content, and rankings for 'specialty coffee Hyderabad'. They appear in the Maps 3-pack and AI recommendations. Grano is currently invisible in those channels, placing it months behind in local search presence \u2014 though as a 2023 startup, this is expected and fixable with focused action on the urgent issues.",
+  "action_plan": [
+    {
+      "action": "Implement server-side rendering (SSR) or rebuild homepage with static HTML so all 708 words and 15 images are in the initial HTML, not loaded via JavaScript.",
+      "priority": "urgent",
+      "effort": "high",
+      "why": "Unlocks all other SEO efforts. Google and AI crawlers currently see 8 words; fixing this makes your content indexable and enables ranking for any keyword. Without this, all other fixes are cosmetic.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    },
+    {
+      "action": "Install free SSL certificate (HTTPS) and redirect all HTTP traffic to HTTPS.",
+      "priority": "urgent",
+      "effort": "low",
+      "why": "Removes 'Not Secure' browser warnings, improves customer trust, satisfies Google ranking signal, and is table stakes for any 2025 website. Takes 10-30 minutes, costs nothing.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    },
+    {
+      "action": "Claim and fully optimize Google Business Profile (if not done): verify address, add 20+ photos, set hours, get first 10 reviews, select categories ('Coffee shop', 'Cafe', 'Coffee roasters').",
+      "priority": "urgent",
+      "effort": "low",
+      "why": "For a local caf\u00e9, 70%+ of discovery happens via Google Maps and 'near me' searches. This is the single highest-ROI action for foot traffic. More impactful than organic SEO in the first 6 months.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    },
+    {
+      "action": "Add LocalBusiness and CafeOrCoffeeShop schema markup with name, address, phone, hours, geo-coordinates, priceRange, and menu highlights.",
+      "priority": "high",
+      "effort": "low",
+      "why": "Powers rich results in search (hours, ratings, 'open now' badges) and strengthens Google Maps integration. Competitors with schema get visual preference in search results. Copy-paste implementation, 1-2 hours.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    },
+    {
+      "action": "Create 4 core pages (Menu, About/Roastery, Location/Contact, Blog or Events) with internal navigation and location-rich content.",
+      "priority": "high",
+      "effort": "medium",
+      "why": "Expands keyword footprint (menu items, roastery story, 'coffee in Jubilee Hills' location page), builds topical authority, improves user experience. Each page is a new ranking opportunity.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    },
+    {
+      "action": "Add H2 section headings to homepage content: 'Locally Roasted Coffee', 'Our Menu', 'Visit Us in Jubilee Hills', etc., with natural keyword use.",
+      "priority": "medium",
+      "effort": "low",
+      "why": "Improves content structure for Google and readability for users. Helps with featured snippet extraction and semantic understanding of what you offer. 30-minute fix.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    },
+    {
+      "action": "Add canonical tag pointing to preferred HTTPS version and set up 301 redirects for HTTP and www variants.",
+      "priority": "medium",
+      "effort": "low",
+      "why": "Prevents duplicate content issues and consolidates ranking signals to one authoritative URL. Do this immediately after SSL installation to avoid indexing confusion.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    },
+    {
+      "action": "Enrich llms.txt with a 150-word summary of your caf\u00e9: services, location, specialty (single-origin, pour-over), ambiance, hours \u2014 optimized for AI recommendation queries.",
+      "priority": "medium",
+      "effort": "low",
+      "why": "Once content is crawlable, this ensures AI systems like ChatGPT and Perplexity can accurately recommend you when users ask for coffee shop suggestions in Hyderabad. Growing channel in 2025.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    },
+    {
+      "action": "Start collecting Google reviews (goal: 10+ in first month, 50+ in first quarter) and respond to every review within 24 hours.",
+      "priority": "high",
+      "effort": "medium",
+      "why": "Reviews are the #1 local ranking factor and the main trust signal for new customers. A caf\u00e9 with 50 reviews and 4.5 stars outranks one with 5 reviews, regardless of website quality. This is ongoing effort but highest ROI for local visibility.",
+      "how_youll_know": "You start appearing for non-brand local searches."
+    }
+  ],
+  "developer_tasks": [
+    {
+      "task": "Implement server-side rendering or static HTML pre-rendering to expose critical content (708 words, 15 images) in the initial HTML before JavaScript executes",
+      "priority": "high",
+      "area": "JavaScript Rendering",
+      "whats_now": "Google's crawler receives only 8 words in the raw HTML before JavaScript runs. The 708 words of coffee menu content and 15 product images only appear after JavaScript executes, making them invisible to search crawlers' first pass and completely invisible to AI crawlers like ChatGPT/Perplexity.",
+      "required": "Migrate to Next.js with SSR/SSG, use framework-specific pre-rendering (Nuxt, Gatsby), or implement dynamic rendering that serves pre-rendered HTML to bots while keeping JavaScript experience for humans.",
+      "code": null
+    },
+    {
+      "task": "Add missing canonical URL tag to homepage",
+      "priority": "high",
+      "area": "Technical SEO",
+      "whats_now": "No canonical tag present. Search engines don't know which version (www vs non-www, http vs https) is authoritative.",
+      "required": "Add canonical link tag in <head> section pointing to the preferred HTTPS version.",
+      "code": "<link rel=\"canonical\" href=\"https://granocoffee.in/\" />"
+    },
+    {
+      "task": "Migrate site from HTTP to HTTPS with SSL certificate and enforce HTTPS redirects",
+      "priority": "high",
+      "area": "Security & SEO",
+      "whats_now": "Site runs on HTTP (not secure). Chrome shows 'Not Secure' warning. Google penalizes non-HTTPS sites in rankings, and payment processors won't work on HTTP.",
+      "required": "Install SSL certificate (free via Let's Encrypt), configure LiteSpeed to serve HTTPS, add 301 redirects from HTTP to HTTPS in .htaccess.",
+      "code": "# Add to .htaccess\nRewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]"
+    },
+    {
+      "task": "Add LocalBusiness schema markup with CafeOrCoffeeShop type to homepage",
+      "priority": "high",
+      "area": "Structured Data",
+      "whats_now": "No schema markup present. Site misses rich snippet opportunities in Google Search and loses visibility in Google Maps/local pack results.",
+      "required": "Add JSON-LD schema in <head> with business name, address, hours, menu, price range for local SEO.",
+      "code": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"CafeOrCoffeeShop\",\n  \"name\": \"GRANO-Coffee Affairs\",\n  \"image\": \"https://granocoffee.in/images/grano-cafe.jpg\",\n  \"@id\": \"https://granocoffee.in\",\n  \"url\": \"https://granocoffee.in\",\n  \"telephone\": \"+91-XXX-XXX-XXXX\",\n  \"priceRange\": \"\u20b9\u20b9\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Jubilee Hills\",\n    \"addressLocality\": \"Hyderabad\",\n    \"addressRegion\": \"Telangana\",\n    \"postalCode\": \"500033\",\n    \"addressCountry\": \"IN\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 17.4326,\n    \"longitude\": 78.4071\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\n    \"opens\": \"08:00\",\n    \"closes\": \"22:00\"\n  },\n  \"servesCuisine\": \"Coffee\",\n  \"menu\": \"https://granocoffee.in/menu\",\n  \"acceptsReservations\": \"False\"\n}\n</script>"
+    },
+    {
+      "task": "Update llms.txt file with comprehensive business details for AI crawler visibility",
+      "priority": "high",
+      "area": "AI Discovery",
+      "whats_now": "llms.txt file exists but content unknown. With all content hidden in JavaScript, AI chatbots like ChatGPT can't discover or recommend the caf\u00e9.",
+      "required": "Populate llms.txt with business name, specialty (artisan coffee roastery), location, signature drinks, hours, atmosphere details.",
+      "code": "# GRANO-Coffee Affairs\n\n> Specialty coffee roastery and caf\u00e9 in Jubilee Hills, Hyderabad\n\n## About\nGRANO-Coffee Affairs is a premium artisan coffee shop serving locally roasted specialty coffee since 2023. We offer specialty lattes, fresh pastries, and a cozy atmosphere in Hyderabad's Jubilee Hills neighborhood.\n\n## Location\nJubilee Hills, Hyderabad, Telangana, India\n\n## Specialties\n- Locally roasted specialty coffee beans\n- Artisan espresso drinks and specialty lattes\n- Fresh baked pastries\n- Cozy caf\u00e9 atmosphere\n- Pour-over and filter coffee options\n\n## Contact\nWebsite: https://granocoffee.in\n\n## Hours\nOpen daily 8:00 AM - 10:00 PM"
+    },
+    {
+      "task": "Fix H1 tag structure - ensure exactly one H1 per page in initial HTML",
+      "priority": "medium",
+      "area": "On-Page SEO",
+      "whats_now": "Raw HTML shows 0 H1 tags before JavaScript runs. After JS, one H1 appears ('Our Passion Is in Our Coffee') but it's invisible to crawlers initially.",
+      "required": "Move H1 tag into server-rendered HTML. Use location-specific wording for local SEO like 'Specialty Coffee Roastery in Jubilee Hills, Hyderabad'.",
+      "code": "<h1>Specialty Coffee Roastery in Jubilee Hills, Hyderabad | GRANO-Coffee Affairs</h1>"
+    },
+    {
+      "task": "Add H2 subheadings to structure content hierarchy in initial HTML",
+      "priority": "medium",
+      "area": "Content Structure",
+      "whats_now": "Zero H2 tags present even after JavaScript loads. Content hierarchy is flat, making it hard for Google to understand page sections (menu, about, location).",
+      "required": "Add H2 tags for major sections: 'Our Coffee Menu', 'About GRANO', 'Visit Our Caf\u00e9', 'Fresh Pastries & Treats'.",
+      "code": "<h2>Our Specialty Coffee Menu</h2>\n<!-- menu items -->\n\n<h2>Freshly Roasted in Hyderabad</h2>\n<!-- about roasting process -->\n\n<h2>Visit Us in Jubilee Hills</h2>\n<!-- location, hours, directions -->"
+    },
+    {
+      "task": "Ensure all 15 images have descriptive alt text in the initial HTML markup",
+      "priority": "medium",
+      "area": "Accessibility & SEO",
+      "whats_now": "Images load via JavaScript. While alt text may be present after JS runs, it's not in the initial HTML that Google indexes first. Need to verify alt text is descriptive (not just 'coffee' but 'flat white latte art at GRANO cafe').",
+      "required": "Add specific alt text to all images in server-rendered HTML describing the coffee drink, pastry, or caf\u00e9 scene shown.",
+      "code": "<img src=\"/images/flat-white.jpg\" alt=\"Flat white with latte art at GRANO Coffee Affairs Hyderabad\" loading=\"lazy\" />\n<img src=\"/images/cafe-interior.jpg\" alt=\"Cozy interior seating at GRANO specialty coffee shop Jubilee Hills\" loading=\"lazy\" />"
+    },
+    {
+      "task": "Create and submit XML sitemap with priority and lastmod dates",
+      "priority": "medium",
+      "area": "Crawlability",
+      "whats_now": "Sitemap present but content/structure unknown. With only 1 page crawled, unclear if menu pages, about page, contact page are included.",
+      "required": "Generate sitemap.xml including all key pages (homepage, menu, about, contact, individual coffee product pages if they exist). Submit to Google Search Console.",
+      "code": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://granocoffee.in/</loc>\n    <lastmod>2024-01-15</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://granocoffee.in/menu</loc>\n    <lastmod>2024-01-15</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://granocoffee.in/about</loc>\n    <lastmod>2024-01-10</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>\n</urlset>"
+    },
+    {
+      "task": "Add internal linking structure between homepage and menu/about/contact pages",
+      "priority": "medium",
+      "area": "Site Architecture",
+      "whats_now": "Zero internal links detected on homepage. Internal links help Google discover pages and pass ranking authority. Caf\u00e9 sites need links to menu, location/hours, about pages.",
+      "required": "Add navigation menu in server-rendered HTML with links to /menu, /about, /contact, /our-coffee. Include footer links and contextual links within body content.",
+      "code": "<nav>\n  <a href=\"/\">Home</a>\n  <a href=\"/menu\">Coffee Menu</a>\n  <a href=\"/our-story\">Our Story</a>\n  <a href=\"/visit\">Visit Us</a>\n  <a href=\"/contact\">Contact</a>\n</nav>"
+    },
+    {
+      "task": "Optimize meta description to include location and unique selling points within 155 characters",
+      "priority": "low",
+      "area": "On-Page SEO",
+      "whats_now": "Current meta description is 173 characters, gets cut off in search results. Mentions 'since 2023' but doesn't say Jubilee Hills or Hyderabad for local search.",
+      "required": "Rewrite to: mention Hyderabad/Jubilee Hills, highlight 'locally roasted' and 'artisan', keep under 155 chars.",
+      "code": "<meta name=\"description\" content=\"GRANO Coffee Affairs - Locally roasted specialty coffee & artisan lattes in Jubilee Hills, Hyderabad. Fresh pastries, cozy caf\u00e9 atmosphere.\" />"
+    },
+    {
+      "task": "Verify and optimize Open Graph tags for social sharing",
+      "priority": "low",
+      "area": "Social SEO",
+      "whats_now": "Open Graph tags present but content unknown. Need to ensure og:image shows caf\u00e9 interior or coffee pour, og:description optimized for Instagram/Facebook shares.",
+      "required": "Add complete OG tags with high-quality image (1200x630px), business description, title, URL, type.",
+      "code": "<meta property=\"og:title\" content=\"GRANO Coffee Affairs - Specialty Coffee in Jubilee Hills, Hyderabad\" />\n<meta property=\"og:description\" content=\"Premium artisan coffee shop serving locally roasted specialty coffee, lattes, and fresh pastries. Visit us in Jubilee Hills.\" />\n<meta property=\"og:image\" content=\"https://granocoffee.in/images/og-cafe.jpg\" />\n<meta property=\"og:url\" content=\"https://granocoffee.in/\" />\n<meta property=\"og:type\" content=\"website\" />"
+    },
+    {
+      "task": "Implement Google Tag Manager to centralize tracking and enable easy marketing tag management",
+      "priority": "low",
+      "area": "Analytics",
+      "whats_now": "GA4 installed but GTM not present. GTM makes it easier to add Facebook Pixel, conversion tracking, heatmaps without developer changes each time.",
+      "required": "Create GTM container, migrate GA4 tracking to fire through GTM, add GTM snippet to <head> and <body>.",
+      "code": "<!-- Google Tag Manager -->\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>\n<!-- End Google Tag Manager -->\n\n<!-- Google Tag Manager (noscript) in <body> -->\n<noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX\"\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript>"
+    },
+    {
+      "task": "Add Menu schema markup to coffee menu page for rich snippets",
+      "priority": "low",
+      "area": "Structured Data",
+      "whats_now": "No Menu schema detected. Caf\u00e9s with Menu schema can show menu items with prices directly in Google Search results, increasing click-through.",
+      "required": "Create /menu page with Menu/MenuItem schema listing signature drinks (espresso, flat white, pour-over) with prices in rupees.",
+      "code": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Menu\",\n  \"hasMenuSection\": [\n    {\n      \"@type\": \"MenuSection\",\n      \"name\": \"Espresso Drinks\",\n      \"hasMenuItem\": [\n        {\n          \"@type\": \"MenuItem\",\n          \"name\": \"Flat White\",\n          \"description\": \"Double espresso with velvety microfoam\",\n          \"offers\": {\n            \"@type\": \"Offer\",\n            \"price\": \"180\",\n            \"priceCurrency\": \"INR\"\n          }\n        },\n        {\n          \"@type\": \"MenuItem\",\n          \"name\": \"Cappuccino\",\n          \"description\": \"Espresso with steamed milk and foam\",\n          \"offers\": {\n            \"@type\": \"Offer\",\n            \"price\": \"160\",\n            \"priceCurrency\": \"INR\"\n          }\n        }\n      ]\n    }\n  ]\n}\n</script>"
+    }
+  ],
+  "marketer_tasks": [
+    {
+      "type": "New Page",
+      "keyword": "best coffee shops in hyderabad",
+      "volume": 2400,
+      "why": "High search volume for people actively looking for coffee shops in your city. GRANO should appear here \u2014 it's prime discovery traffic for specialty coffee seekers in Hyderabad.",
+      "title": "GRANO Coffee Affairs \u2013 Best Specialty Coffee in Hyderabad | Jubilee Hills",
+      "word_count": "1200+ words",
+      "structure": [
+        "H1: Best Specialty Coffee in Hyderabad \u2013 GRANO Coffee Affairs",
+        "H2: Why GRANO Stands Out Among Hyderabad's Coffee Shops",
+        "H3: Locally Roasted, Globally Inspired Beans",
+        "H3: Our Signature Drinks & Seasonal Menu",
+        "H2: What Makes a Great Specialty Coffee Shop?",
+        "H3: Bean Sourcing & Roasting Standards",
+        "H3: Barista Expertise & Brewing Methods",
+        "H2: Visit GRANO in Jubilee Hills",
+        "H3: Location, Hours & Parking",
+        "H3: What to Expect When You Visit",
+        "H2: Customer Reviews & Testimonials",
+        "H2: FAQ: Your Questions About GRANO Answered"
+      ]
+    },
+    {
+      "type": "New Page",
+      "keyword": "coffee roasters hyderabad",
+      "volume": 880,
+      "why": "Coffee enthusiasts searching for roasters are high-value customers who buy beans regularly. This keyword attracts both wholesale buyers and home brewers looking for fresh, local roasts.",
+      "title": "Hyderabad's Premier Coffee Roastery | Freshly Roasted Beans at GRANO",
+      "word_count": "900+ words",
+      "structure": [
+        "H1: Premium Coffee Roastery in Hyderabad \u2013 GRANO Coffee Affairs",
+        "H2: Our Coffee Roasting Philosophy",
+        "H3: Single-Origin vs. Blends: What We Roast",
+        "H3: Small-Batch Roasting for Maximum Freshness",
+        "H2: Shop Our Roasted Coffee Beans",
+        "H3: Current Bean Selection & Tasting Notes",
+        "H3: Whole Bean vs. Ground: What's Right for You?",
+        "H2: The Science Behind Our Roasting Process",
+        "H2: Coffee Bean Subscriptions & Wholesale",
+        "H3: Subscribe for Fresh Beans Delivered Monthly",
+        "H3: Wholesale Partnerships for Caf\u00e9s & Restaurants"
+      ]
+    },
+    {
+      "type": "New Page",
+      "keyword": "specialty coffee hyderabad",
+      "volume": 590,
+      "why": "This is your exact business category. People using this term understand coffee quality and are willing to pay premium prices \u2014 your ideal customer segment.",
+      "title": "Specialty Coffee in Hyderabad | Third-Wave Coffee at GRANO",
+      "word_count": "1000+ words",
+      "structure": [
+        "H1: Hyderabad's Specialty Coffee Destination \u2013 GRANO Coffee Affairs",
+        "H2: What Is Specialty Coffee? (And Why It Matters)",
+        "H3: The 80+ Point Scoring System Explained",
+        "H3: How Specialty Coffee Differs from Commercial Beans",
+        "H2: GRANO's Specialty Coffee Selection",
+        "H3: Current Single-Origin Offerings",
+        "H3: Our Espresso Blends & Brewing Recommendations",
+        "H2: Brewing Methods We Use & Teach",
+        "H3: Pour Over, Aeropress, V60, and Cold Brew",
+        "H2: Coffee Tasting Events & Workshops",
+        "H2: Meet Our Baristas & Roasters",
+        "H2: Visit Our Jubilee Hills Location"
+      ]
+    },
+    {
+      "type": "New Page",
+      "keyword": "cafes in jubilee hills",
+      "volume": 1900,
+      "why": "Hyper-local search volume from people in your immediate neighborhood. This is walk-in traffic \u2014 the backbone of any caf\u00e9 business. Must capture this.",
+      "title": "GRANO Coffee Affairs \u2013 Cozy Caf\u00e9 in Jubilee Hills, Hyderabad",
+      "word_count": "800+ words",
+      "structure": [
+        "H1: Your Neighborhood Caf\u00e9 in Jubilee Hills \u2013 GRANO Coffee Affairs",
+        "H2: Why Locals Love GRANO",
+        "H3: Fresh Pastries & Light Bites Daily",
+        "H3: Perfect for Remote Work, Meetings & Dates",
+        "H2: Our Menu Highlights",
+        "H3: Signature Coffee Drinks",
+        "H3: Tea, Smoothies & Non-Coffee Options",
+        "H3: Food Menu: Pastries, Sandwiches & Snacks",
+        "H2: Visit Us in Jubilee Hills",
+        "H3: Address, Hours & How to Find Us",
+        "H3: Parking & Public Transport Access",
+        "H2: Events & Community at GRANO",
+        "H2: Photo Gallery: Inside Our Caf\u00e9"
+      ]
+    },
+    {
+      "type": "New Page",
+      "keyword": "coffee beans online hyderabad",
+      "volume": 720,
+      "why": "E-commerce opportunity. People searching this want to buy beans for home brewing. If you sell beans online (or plan to), this keyword converts directly to revenue.",
+      "title": "Buy Fresh Coffee Beans Online in Hyderabad | GRANO Coffee Delivery",
+      "word_count": "700+ words",
+      "structure": [
+        "H1: Buy Freshly Roasted Coffee Beans Online \u2013 Hyderabad Delivery",
+        "H2: Shop GRANO's Coffee Bean Collection",
+        "H3: Current Bean Selection & Prices",
+        "H3: Roast Levels: Light, Medium, Dark Explained",
+        "H2: Why Buy from GRANO?",
+        "H3: Roasted to Order for Maximum Freshness",
+        "H3: Same-Day Delivery in Hyderabad",
+        "H2: How to Choose Your Beans",
+        "H3: Espresso vs. Filter Coffee Beans",
+        "H3: Grind Size Guide for Your Brewing Method",
+        "H2: Subscription Plans & Bulk Discounts",
+        "H2: Customer Reviews & Photos"
+      ]
+    },
+    {
+      "type": "Optimise Existing",
+      "keyword": "specialty coffee shop hyderabad",
+      "volume": 1100,
+      "why": "Your homepage currently targets this well ('Specialty Coffee Shop in Hyderabad' in title), but the page is JavaScript-rendered with only 8 words visible to crawlers initially. Optimizing the server-rendered HTML will dramatically improve rankings.",
+      "title": "GRANO-Coffee Affairs | Specialty Coffee Shop in Hyderabad (Keep Existing)",
+      "word_count": "900+ words (ensure visible in initial HTML)",
+      "structure": [
+        "H1: Our Passion Is in Our Coffee (existing \u2014 good)",
+        "H2: What Makes GRANO Different (NEW \u2014 add this)",
+        "H3: Locally Roasted Since 2023",
+        "H3: Ethically Sourced, Expertly Brewed",
+        "H2: Our Coffee & Menu (NEW)",
+        "H3: Signature Specialty Drinks",
+        "H3: Fresh Pastries & Light Meals",
+        "H2: Visit Our Jubilee Hills Caf\u00e9 (NEW)",
+        "H3: Location, Hours & Contact",
+        "H2: Follow Our Coffee Journey on Instagram"
+      ]
+    },
+    {
+      "type": "New Page",
+      "keyword": "third wave coffee hyderabad",
+      "volume": 390,
+      "why": "Niche but high-intent search by coffee connoisseurs. These customers value craft, transparency, and quality \u2014 exactly what specialty roasteries should attract.",
+      "title": "Third-Wave Coffee Movement in Hyderabad | GRANO Coffee Affairs",
+      "word_count": "1100+ words",
+      "structure": [
+        "H1: Third-Wave Coffee Has Arrived in Hyderabad \u2013 GRANO Leads the Way",
+        "H2: What Is Third-Wave Coffee?",
+        "H3: The Evolution from Instant to Artisan",
+        "H3: Transparency, Sustainability & Craft",
+        "H2: How GRANO Embodies Third-Wave Principles",
+        "H3: Direct Trade & Farmer Relationships",
+        "H3: Precision Roasting & Brewing Techniques",
+        "H2: The Difference You Can Taste",
+        "H3: Flavor Profiles: Bright, Fruity, Clean",
+        "H2: Coffee Education at GRANO",
+        "H3: Tasting Sessions & Barista Workshops",
+        "H2: Join the Movement \u2013 Visit GRANO in Jubilee Hills"
+      ]
+    },
+    {
+      "type": "New Page",
+      "keyword": "best espresso in hyderabad",
+      "volume": 510,
+      "why": "Espresso lovers are repeat customers who visit often. Ranking here positions GRANO as the go-to for quality espresso drinks \u2014 high lifetime value customers.",
+      "title": "Best Espresso in Hyderabad | GRANO's Signature Espresso Blends",
+      "word_count": "750+ words",
+      "structure": [
+        "H1: Hyderabad's Best Espresso \u2013 Crafted Daily at GRANO Coffee Affairs",
+        "H2: What Makes Great Espresso?",
+        "H3: Bean Selection & Roast Profile",
+        "H3: Extraction Science: Pressure, Temperature, Time",
+        "H2: GRANO's Espresso Menu",
+        "H3: Classic Espresso, Americano, Macchiato",
+        "H3: Specialty Lattes & Cappuccinos",
+        "H2: Our Espresso Blends Explained",
+        "H3: Signature House Blend Tasting Notes",
+        "H3: Seasonal Single-Origin Espresso",
+        "H2: Why Our Espresso Stands Out",
+        "H2: Visit GRANO for Your Daily Espresso Fix"
+      ]
+    }
+  ],
+  "_meta": {
+    "model": "claude-sonnet-4-5",
+    "pages_crawled": 1,
+    "generated": "2026-06-20T00:30:04.727541"
+  }
+}

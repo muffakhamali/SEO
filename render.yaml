@@ -1,0 +1,19 @@
+# Render Blueprint — deploys StrathenX SEO Check as a Docker web service.
+# In Render: New + → Blueprint → connect this repo. Then set the secret env vars.
+services:
+  - type: web
+    name: strathenx-seo-check
+    runtime: docker
+    plan: free            # change to "starter" ($7/mo) if Chromium needs more RAM
+    healthCheckPath: /
+    envVars:
+      - key: FLASK_DEBUG
+        value: "0"
+      - key: ANTHROPIC_API_KEY
+        sync: false        # set in the Render dashboard (secret)
+      - key: DATAFORSEO_USERNAME
+        sync: false
+      - key: DATAFORSEO_PASSWORD
+        sync: false
+      - key: STRATHENX_MODEL
+        value: claude-sonnet-4-5
